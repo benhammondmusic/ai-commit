@@ -15,7 +15,7 @@ AI-powered git commit message generator that creates concise, conventional commi
 - `git`
 - `curl`
 - `jq` (for JSON parsing)
-- OpenAI API key
+- OpenAI API key (works even with a free-tier account)
 
 ## Installation
 
