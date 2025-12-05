@@ -1,4 +1,4 @@
-# ai-commit
+# ai-commit 🤖
 
 AI-powered git commit message generator that creates concise, conventional commit messages from your staged changes using OpenAI's API.
 
